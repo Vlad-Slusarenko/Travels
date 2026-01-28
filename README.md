@@ -1,2 +1,2 @@
-# Travel
-Travel. School project
+# Travels
+Travels. School project
